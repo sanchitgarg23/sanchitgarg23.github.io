@@ -1,0 +1,6 @@
+{
+  "stocksense": { "featured": true, "order": 1 },
+  "AnnonChat": { "featured": true, "order": 2 },
+  "hacker-vs-builder": { "featured": true, "order": 3 },
+  "Research-Agent": { "featured": false }
+}

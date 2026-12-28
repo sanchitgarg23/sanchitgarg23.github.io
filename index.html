@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sanchit Garg - Portfolio</title>
+  <!-- TODO [ADD: role] in the description below -->
+  <meta name="description" content="Sanchit Garg — [ADD: role, e.g. Full-stack developer] who builds fast, playful products. Pick a shipping container to open each part of the portfolio.">
+  <meta name="theme-color" content="#0f74e0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f74e0'/%3E%3Crect x='4' y='10' width='24' height='13' rx='1.5' fill='%23e5322d'/%3E%3Cpath d='M16 10v13M10 10v13M22 10v13' stroke='%23a91f1b' stroke-width='1.4'/%3E%3Crect x='11' y='5' width='10' height='3' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sanchit Garg - Portfolio">
+  <meta property="og:description" content="A depot of colourful shipping containers. Each one holds a piece of my work — pick one.">
+  <!-- TODO [ADD: preview image] absolute URL of a 1200×630 screenshot, e.g. https://USERNAME.github.io/og.png -->
+  <meta property="og:image" content="[ADD: preview image]">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=cabinet-grotesk@400,500,700,800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap">
+
+  <link rel="stylesheet" href="styles.css?v=20261228v">
+  <link rel="stylesheet" href="claw.css?v=20261228z">
+  <noscript>
+    <style>
+      body.depot { height: auto; overflow: visible; }
+      .stage { height: auto; overflow: visible; padding: 120px var(--pad) 60px; display: grid; gap: 18px; }
+      .box { position: static !important; width: auto; height: auto; }
+      .box .content { position: static; opacity: 1; padding: 28px; border-radius: 18px; background: var(--navy); font-size: 16px; }
+      .rail, .claw, .hint { display: none; }
+    </style>
+  </noscript>
+</head>
+<body class="depot">
+  <a class="skip" href="#stage">Skip to the containers</a>
+
+  <header class="nav">
+    <a class="logo" href="index.html" aria-label="Sanchit Garg — home">
+      <!-- Optional: drop a logo.png next to this file and it replaces the wordmark automatically. -->
+      <img src="logo.png" alt="" width="112" height="40" hidden onload="this.hidden=false;this.nextElementSibling.hidden=true">
+      <span class="wordmark">sanchit<i>.</i></span>
+    </a>
+
+    <nav aria-label="Sections">
+      <ul class="nav-links">
+        <li><a href="#work" data-pick="work">Work</a></li>
+        <li><a href="#achievements" data-pick="achievements">Achievements</a></li>
+        <li><a href="#about" data-pick="about">About</a></li>
+        <li><a href="#contact" data-pick="contact">Contact</a></li>
+        <li><a href="projects.html" class="nav-projects">All projects <span aria-hidden="true">→</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="hire" data-resume>Download CV <span aria-hidden="true">↗</span><small>Soon</small></a>
+  </header>
+
+  <main class="stage" id="stage" tabindex="-1">
+    <h1 class="sr-only">Sanchit Garg — portfolio. Seven shipping containers; open one to read that section.</h1>
+
+    <p class="depot-line" aria-hidden="true">SANCHIT'S DEPOT · <b>7 CONTAINERS</b> · 2026</p>
+    <div class="backdrop" aria-hidden="true">PORTFOLIO</div>
+
+    <div class="rail" aria-hidden="true"></div>
+    <div class="claw" aria-hidden="true">
+      <div class="carriage"><i></i><i></i></div>
+      <div class="rod"></div>
+      <div class="head"><span class="lamp"></span></div>
+      <div class="arms"><span class="finger l"></span><span class="finger r"></span></div>
+    </div>
+
+    <div class="pile" id="pile">
+
+      <!-- 1 · EDUCATION -------------------------------------------------------->
+      <div class="box" data-slug="education" data-name="Education" data-label="EDUCA|TION" data-tag="SANCHIT" data-code="SGXU 260101"
+           style="--c:var(--c-red);--dk:var(--d-red);--accent:var(--a-red)">
+        <section class="content" aria-labelledby="h-education">
+          <div class="inner">
+            <p class="kicker">01 / Education</p>
+            <h2 id="h-education" tabindex="-1">Where I <em>study</em>.</h2>
+            <ol class="edu-list">
+              <li class="edu">
+                <span class="edu-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5 12 5l10 4.5-10 4.5L2 9.5Z"/><path d="M6 11.3v4.4c0 1.3 2.7 2.8 6 2.8s6-1.5 6-2.8v-4.4"/><path d="M22 9.5v5"/></svg>
+                </span>
+                <div class="edu-body">
+                  <p class="edu-status"><span class="dot" aria-hidden="true"></span>Currently pursuing</p>
+                  <h3>Rishihood University</h3>
+                  <p class="edu-degree">B.Tech in Artificial Intelligence &amp; Machine Learning</p>
+                </div>
+              </li>
+              <li class="edu edu-sm">
+                <span class="edu-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5"/><path d="M12 5V2.5h3"/></svg>
+                </span>
+                <div class="edu-body">
+                  <p class="edu-kind">School</p>
+                  <h3>Little Flower Convent School</h3>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </section>
+      </div>
+
+      <!-- 2 · FEATURED PROJECTS ------------------------------------------------>
+      <div class="box" data-slug="work" data-name="Featured Projects" data-label="FEATURED|PROJECTS" data-tag="02" data-code="SGXU 260202"
+           style="--c:var(--c-orange);--dk:var(--d-orange);--accent:var(--a-orange)">
+        <section class="content" aria-labelledby="h-work">
+          <div class="inner">
+            <p class="kicker">02 / Featured projects</p>
+            <h2 id="h-work" tabindex="-1">My <em>best</em> work.</h2>
+            <!-- Filled from projects.json (featured: true). Fallback list lives in claw.js -> FALLBACK_PROJECTS -->
+            <ul class="cards" id="top3" aria-label="Featured projects"></ul>
+            <a class="pill see-all" href="projects.html">See all projects <span aria-hidden="true">→</span></a>
+          </div>
+        </section>
+      </div>
+
+      <!-- 3 · ACHIEVEMENTS --------------------------------------------------->
+      <div class="box" data-slug="achievements" data-name="Achievements" data-label="ACHIE|VEMENTS" data-tag="03" data-code="SGXU 260303"
+           style="--c:var(--c-yellow);--dk:var(--d-yellow);--accent:var(--a-yellow)">
+        <section class="content" aria-labelledby="h-achievements">
+          <div class="inner">
+            <p class="kicker">03 / Achievements</p>
+            <h2 id="h-achievements" tabindex="-1"><em>Wins</em> so far.</h2>
+            <!-- Certificate links: paste each URL into CERTIFICATES at the top of claw.js. -->
+            <ol class="wins">
+              <li class="win">
+                <div class="win-top"><b class="win-no">01</b><span class="win-result">Winner</span></div>
+                <h3>Smart India Hackathon 2025</h3>
+                <p class="win-desc">Winner of Smart India Hackathon 2025.</p>
+                <a class="win-cert" data-cert="sih" aria-disabled="true">View Certificate <span aria-hidden="true">↗</span><small>Coming soon</small></a>
+              </li>
+              <li class="win">
+                <div class="win-top"><b class="win-no">02</b><span class="win-result">3rd Rank</span></div>
+                <h3>GDG</h3>
+                <p class="win-desc">Secured 3rd rank at GDG.</p>
+                <a class="win-cert" data-cert="gdg" aria-disabled="true">View Certificate <span aria-hidden="true">↗</span><small>Coming soon</small></a>
+              </li>
+              <li class="win">
+                <div class="win-top"><b class="win-no">03</b><span class="win-result">3rd Position</span></div>
+                <h3>Klymo 1.0</h3>
+                <p class="win-desc">Secured 3rd position at Klymo 1.0.</p>
+                <a class="win-cert" data-cert="klymo" aria-disabled="true">View Certificate <span aria-hidden="true">↗</span><small>Coming soon</small></a>
+              </li>
+            </ol>
+          </div>
+        </section>
+      </div>
+
+      <!-- 4 · ABOUT ME ------------------------------------------------------->
+      <div class="box" data-slug="about" data-name="About Me" data-label="ABOUT|ME" data-tag="04" data-code="SGXU 260404"
+           style="--c:var(--c-blue);--dk:var(--d-blue);--accent:var(--a-blue)">
+        <section class="content" aria-labelledby="h-about">
+          <div class="inner">
+            <p class="kicker">04 / About me</p>
+            <h2 id="h-about" tabindex="-1">Beyond the <em>code</em>.</h2>
+            <div class="about-copy">
+              <p>I'm a curious builder who enjoys exploring what's possible with technology.</p>
+              <p>Currently pursuing B.Tech in AI &amp; Machine Learning, I enjoy working across software development, intelligent systems, and problem-solving.</p>
+              <p>From building web applications to experimenting with AI agents and participating in hackathons, I believe the best way to learn is to build, experiment, and challenge myself.</p>
+            </div>
+            <p class="explore-k">Currently exploring</p>
+            <ul class="explore" aria-label="Currently exploring">
+              <li>Artificial Intelligence</li>
+              <li>Machine Learning</li>
+              <li>Software Engineering</li>
+              <li>AI Agents</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <!-- 5 · TECH STACK ----------------------------------------------------->
+      <div class="box" data-slug="stack" data-name="Tech Stack" data-label="TECH|STACK" data-tag="05" data-code="SGXU 260505"
+           style="--c:var(--c-grey);--dk:var(--d-grey);--accent:var(--a-grey)">
+        <section class="content" aria-labelledby="h-stack">
+          <div class="inner">
+            <p class="kicker">05 / Tech stack</p>
+            <h2 id="h-stack" tabindex="-1">What's in the <em>box</em>.</h2>
+            <dl class="stack-grid">
+              <div class="stack-row">
+                <dt><b>01</b>Machine Learning</dt>
+                <dd><ul class="stack-tags"><li>Scikit-learn</li><li>NumPy</li><li>Pandas</li><li>Optuna</li></ul></dd>
+              </div>
+              <div class="stack-row">
+                <dt><b>02</b>Deep Learning</dt>
+                <dd><ul class="stack-tags"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Torchvision</li></ul></dd>
+              </div>
+              <div class="stack-row">
+                <dt><b>03</b>Data Science &amp; Visualization</dt>
+                <dd><ul class="stack-tags"><li>Matplotlib</li><li>Seaborn</li><li>Jupyter Notebook</li><li>SciPy</li></ul></dd>
+              </div>
+              <div class="stack-row">
+                <dt><b>04</b>NLP &amp; Generative AI</dt>
+                <dd><ul class="stack-tags"><li>Hugging Face</li><li>Transformers</li><li>LangChain</li><li>LLM APIs</li></ul></dd>
+              </div>
+              <div class="stack-row">
+                <dt><b>05</b>AI Agents &amp; Automation</dt>
+                <dd><ul class="stack-tags"><li>LangGraph</li><li>Agentic Workflows</li><li>RAG</li><li>Vector Databases</li></ul></dd>
+              </div>
+              <div class="stack-row">
+                <dt><b>06</b>Languages &amp; Dev Tools</dt>
+                <dd><ul class="stack-tags"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>React / Next.js</li><li>Node.js</li><li>Git &amp; GitHub</li><li>Docker</li></ul></dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+      </div>
+
+      <!-- 6 · HOW I WORK ----------------------------------------------------->
+      <div class="box" data-slug="process" data-name="Experience" data-label="EXPERI|ENCE" data-tag="06" data-code="SGXU 260606"
+           style="--c:var(--c-red);--dk:var(--d-red);--accent:var(--a-red)">
+        <section class="content" aria-labelledby="h-process">
+          <div class="inner">
+            <p class="kicker">06 / Experience</p>
+            <h2 id="h-process" tabindex="-1">Where I've <em>contributed</em>.</h2>
+            <ol class="xp" aria-label="Experience">
+              <li class="xp-card">
+                <div class="xp-top"><b class="xp-no">01</b><span class="xp-role">Consultant</span></div>
+                <h3>WorldQuant BRAIN</h3>
+                <p class="xp-meta"><span>Field</span>Quantitative Research / Alpha Research</p>
+                <p class="xp-desc">Developing quantitative trading signals (Alphas) through data analysis, mathematical research, and systematic experimentation.</p>
+              </li>
+              <li class="xp-card">
+                <div class="xp-top"><b class="xp-no">02</b><span class="xp-role">Intern</span></div>
+                <h3>TopSkill</h3>
+                <p class="xp-meta"><span>Duration</span>3 Months</p>
+                <p class="xp-desc">Gained practical industry experience, strengthened technical skills, and developed professional knowledge through an internship.</p>
+              </li>
+            </ol>
+          </div>
+        </section>
+      </div>
+
+      <!-- 7 · SAY HELLO ------------------------------------------------------>
+      <div class="box" data-slug="contact" data-name="Say Hello" data-label="SAY|HELLO" data-tag="07" data-code="SGXU 260707"
+           style="--c:var(--c-navy);--dk:var(--d-navy);--accent:var(--a-navy)">
+        <section class="content" aria-labelledby="h-contact">
+          <div class="inner">
+            <p class="kicker">07 / Say hello</p>
+            <h2 id="h-contact" tabindex="-1">Let's work <em>together</em>.</h2>
+            <p>Hiring, collaborating, or just curious? My inbox is open.</p>
+            <a class="pill mail" href="mailto:sanchitgarg23april@gmail.com">sanchitgarg23april@gmail.com <span aria-hidden="true">↗</span></a>
+            <p class="links">
+              <!-- TODO [ADD: LinkedIn URL] -->
+              <a href="https://github.com/sanchitgarg23" target="_blank" rel="noopener">GitHub</a>
+              <span aria-hidden="true">·</span>
+              <a href="[ADD: LinkedIn URL]" target="_blank" rel="noopener">LinkedIn</a>
+              <span aria-hidden="true">·</span>
+              <!-- Résumé: set the PDF in resume.js (RESUME_URL) -->
+              <a data-resume>Résumé<small>Soon</small></a>
+            </p>
+          </div>
+        </section>
+      </div>
+
+    </div>
+
+    <p class="hint" aria-hidden="true">PICK A CONTAINER <span>↓</span></p>
+    <p class="sr-only" id="live" aria-live="polite" aria-atomic="true"></p>
+  </main>
+
+  <script src="resume.js?v=20261228l" defer></script>
+  <script src="claw.js?v=20261228l" defer></script>
+</body>
+</html>
